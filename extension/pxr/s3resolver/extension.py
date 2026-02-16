@@ -32,8 +32,8 @@ except ImportError:
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-# extension/pxr/s3resolver/pxr/s3resolver/extension.py → 4 levels up = extension/
-_EXT_DIR = Path(__file__).resolve().parent.parent.parent.parent
+# extension/pxr/s3resolver/extension.py → 2 levels up = extension/
+_EXT_DIR = Path(__file__).resolve().parent.parent.parent
 
 
 def _get_cache_dir() -> Path:
