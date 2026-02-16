@@ -32,7 +32,7 @@ except ImportError:
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-# extension/pxr/s3resolver/extension.py → 2 levels up = extension/
+# extension/pxr/s3/resolver.py → 2 levels up = extension/
 _EXT_DIR = Path(__file__).resolve().parent.parent.parent
 
 

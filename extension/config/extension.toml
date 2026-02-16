@@ -10,6 +10,6 @@ authors = ["camopel@gmail.com"]
 python = ["cp311"]
 
 [[python.module]]
-name = "pxr.s3resolver"
+name = "pxr.s3"
 
 [dependencies]
