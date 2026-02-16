@@ -1,0 +1,20 @@
+{
+    "Plugins": [
+        {
+            "Type": "library",
+            "Name": "s3Resolver",
+            "Info": {
+                "Types": {
+                    "S3Resolver": {
+                        "bases": ["ArResolver"],
+                        "implementsContexts": true,
+                        "uriSchemes": ["s3"]
+                    }
+                },
+                "SdfMetadata": {}
+            },
+            "LibraryPath": "../s3Resolver.so",
+            "ResourcePath": "."
+        }
+    ]
+}

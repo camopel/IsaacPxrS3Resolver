@@ -1,0 +1,15 @@
+[package]
+version = "1.0.0"
+title = "IsaacPxrS3Resolver"
+description = "Native C++ ArResolver for s3:// URIs with local disk caching and DFS dependency crawl."
+category = "Simulation"
+keywords = ["USD", "S3", "resolver", "assets", "cache", "ArResolver"]
+authors = ["camopel@gmail.com"]
+
+[package.target]
+python = ["cp311"]
+
+[[python.module]]
+name = "pxr.s3resolver"
+
+[dependencies]
