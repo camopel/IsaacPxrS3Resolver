@@ -32,7 +32,7 @@ except ImportError:
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-# extension/omni/s3/resolver/extension.py → 4 levels up = extension/
+# extension/pxr/s3resolver/pxr/s3resolver/extension.py → 4 levels up = extension/
 _EXT_DIR = Path(__file__).resolve().parent.parent.parent.parent
 
 
